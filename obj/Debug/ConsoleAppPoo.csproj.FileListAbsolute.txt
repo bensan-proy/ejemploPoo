@@ -1,0 +1,7 @@
+C:\Users\Administrador\source\repos\ConsoleAppPoo\bin\Debug\ConsoleAppPoo.exe.config
+C:\Users\Administrador\source\repos\ConsoleAppPoo\bin\Debug\ConsoleAppPoo.exe
+C:\Users\Administrador\source\repos\ConsoleAppPoo\bin\Debug\ConsoleAppPoo.pdb
+C:\Users\Administrador\source\repos\ConsoleAppPoo\obj\Debug\ConsoleAppPoo.csproj.AssemblyReference.cache
+C:\Users\Administrador\source\repos\ConsoleAppPoo\obj\Debug\ConsoleAppPoo.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\source\repos\ConsoleAppPoo\obj\Debug\ConsoleAppPoo.exe
+C:\Users\Administrador\source\repos\ConsoleAppPoo\obj\Debug\ConsoleAppPoo.pdb

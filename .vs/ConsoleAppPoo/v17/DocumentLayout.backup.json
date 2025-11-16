@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|c:\\users\\administrador\\source\\repos\\consoleapppoo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|c:\\users\\administrador\\source\\repos\\consoleapppoo\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|solutionrelative:producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|c:\\users\\administrador\\source\\repos\\consoleapppoo\\productoalimenticio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|solutionrelative:productoalimenticio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|c:\\users\\administrador\\source\\repos\\consoleapppoo\\productotecnologia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDAB48D3-30E8-41E7-BF00-A58783F8D163}|ConsoleAppPoo.csproj|solutionrelative:productotecnologia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductoAlimenticio.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\ProductoAlimenticio.cs",
+              "RelativeDocumentMoniker": "ProductoAlimenticio.cs",
+              "ToolTip": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\ProductoAlimenticio.cs*",
+              "RelativeToolTip": "ProductoAlimenticio.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:01:07.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductoTecnologia.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\ProductoTecnologia.cs",
+              "RelativeDocumentMoniker": "ProductoTecnologia.cs",
+              "ToolTip": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\ProductoTecnologia.cs*",
+              "RelativeToolTip": "ProductoTecnologia.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:51:42.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\Producto.cs",
+              "RelativeDocumentMoniker": "Producto.cs",
+              "ToolTip": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\Producto.cs*",
+              "RelativeToolTip": "Producto.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:37:26.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Administrador\\source\\repos\\ConsoleAppPoo\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T12:35:57.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
